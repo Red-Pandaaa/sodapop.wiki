@@ -11,4 +11,6 @@ _6th-level evocation_
 &nbsp;&nbsp;&nbsp;&nbsp;_**At Higher Levels:** When you cast this spell using a spell slot of 7th level or higher, the individual balls' damage increases by 1d6, and the combined balls damage increase by 2d6 for each slot level above 6th._
 ##### _Spell Lists: Bard, Sorcerer, Wizard_  
   
-_This spell's name will be changed eventually._
+_This spell's name will be changed eventually._  
+
+[Make sure to change the link and name on the main spells list]: # 
