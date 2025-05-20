@@ -2,6 +2,15 @@
 Wiki for Dungeons and Dragons homebrew that I have created  
 As always, check in with your DM first before using anything here
 
+## Table of Contents
+#### **Classes:**
+- [Sidekick - Indebted Servant](https://github.com/Red-Pandaaa/sodapop/blob/main/Classes/Sidekick%20-%20Indebted%20Servant.txt)
+
+#### **Subclasses:**
+- [Sorcerer - Phoenix Sorcery (Rework)](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Sorcerer%20-%20Phoenix%20Sorcery%20-%20Rework.txt)
+- [Sorcerer - Draconic Bloodline (Rework)](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Sorcerer%20-%20Draconic%20Bloodline%20-%20Rework.txt)
+- [Indebted Servant - Gamil](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Indebted%20Servant%20-%20Gamil.txt)
+
 #### **Spells:**  
 ##### Cantrips:
 - [Ados' Dope Shades](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/0th%20-%20Ados'%20Dope%20Shades%20-%20Enchantment.txt) - Enchantment  
@@ -37,11 +46,3 @@ As always, check in with your DM first before using anything here
 - I use word wrap when I type out my everything. I suggest you also do, otherwise it will look odd.
 - I use Visual Studio Code for _all_ of my D&D stuff, including character sheets. If something looks awfully plaintext, thats because it is.
 - If you spy any line that starts with a "#", that is meant to be a comment, not part of the spell.
-## Table of Contents
-#### **Classes:**
-- [Sidekick - Indebted Servant](https://github.com/Red-Pandaaa/sodapop/blob/main/Classes/Sidekick%20-%20Indebted%20Servant.txt)
-
-#### **Subclasses:**
-- [Sorcerer - Phoenix Sorcery (Rework)](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Sorcerer%20-%20Phoenix%20Sorcery%20-%20Rework.txt)
-- [Sorcerer - Draconic Bloodline (Rework)](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Sorcerer%20-%20Draconic%20Bloodline%20-%20Rework.txt)
-- [Indebted Servant - Gamil](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Indebted%20Servant%20-%20Gamil.txt)
