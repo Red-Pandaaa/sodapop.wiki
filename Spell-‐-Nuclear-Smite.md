@@ -8,7 +8,7 @@ _9th-level Evocation_
 &nbsp;&nbsp;&nbsp;&nbsp;The next time you hit a creature with a melee weapon attack before this spell ends, your weapon erupts with an illustrious explosion. Each creature in a 20-foot radius of your attack (including you) must make a Dexterity saving throw. On a failed save, a creature takes 20d12 + 150 force damage and is pushed 40 feet away from the impact point. On a successful save, the creature takes half as much damage and is pushed 20 feet away. The explosion spreads around corners and vaporizes flammable objects in the area that aren't benig worn or carried  
   
 &nbsp;&nbsp;&nbsp;&nbsp;In addition, unsecured objects that are completely within the area of effect are automatically pushed 40 feet away from you by the spell’s effect, and the spell emits a resounding boom audible out to 300 feet.
-##### _Classes: Paladin_
+##### _Spell Lists: Paladin_
 
 <details>
   <summary><i>Homebrew Notes</i></summary>
