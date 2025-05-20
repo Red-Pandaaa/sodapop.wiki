@@ -2,22 +2,22 @@
 # Indebted Servant
 | Level |Proficiency<br/>Bonus|Class Features|Cantrips<br/>Known|Spells<br/>Known|Invocations<br/>Known|1st|2nd|3rd|4th|5th|
 |:------|:--:|:-------------------------------|:--------:|:------:|:-----------:|:---:|:---:|:---:|:---:|:---:|
-| 1st   | +2 | Master's Proxy, Spellcasting   |    2     |   1    |      ─      |  2  |  ─  |  ─  |  ─  |  ─  |
-| 2nd   | +2 |                                |    2     |   2    |      ─      |  2  |  ─  |  ─  |  ─  |  ─  |
-| 3rd   | +2 | Eldritch Invocations           |    2     |   3    |      2      |  3  |  ─  |  ─  |  ─  |  ─  |
-| 4th   | +2 | Ability Score Improvement      |    3     |   3    |      2      |  3  |  ─  |  ─  |  ─  |  ─  |
-| 5th   | +3 |                                |    3     |   4    |      2      |  4  |  2  |  ─  |  ─  |  ─  |
-| 6th   | +3 | Master Feature, Indebted Eyes  |    3     |   4    |      2      |  4  |  2  |  ─  |  ─  |  ─  |
-| 7th   | +3 |                                |    3     |   5    |      2      |  4  |  3  |  ─  |  ─  |  ─  |
-| 8th   | +3 | Ability Score Improvement      |    3     |   5    |      2      |  4  |  3  |  ─  |  ─  |  ─  |
-| 9th   | +4 |                                |    3     |   6    |      3      |  4  |  3  |  2  |  ─  |  ─  |
-| 10th  | +4 | Master Feature, Indebted Hands |    4     |   6    |      3      |  4  |  3  |  2  |  ─  |  ─  |
-| 11th  | +4 |                                |    4     |   7    |      3      |  4  |  3  |  3  |  ─  |  ─  |
-| 12th  | +4 | Ability Score Improvement      |    4     |   7    |      3      |  4  |  3  |  3  |  ─  |  ─  |
-| 13th  | +5 |                                |    4     |   8    |      4      |  4  |  3  |  3  |  1  |  ─  |
-| 14th  | +5 | Master Feature, Indebted Brain |    4     |   8    |      4      |  4  |  3  |  3  |  1  |  ─  |
-| 15th  | +5 |                                |    4     |   9    |      4      |  4  |  3  |  3  |  2  |  ─  |
-| 16th  | +5 | Ability Score Improvement      |    4     |   9    |      4      |  4  |  3  |  3  |  2  |  ─  |
+| 1st   | +2 | Master's Proxy, Spellcasting   |    2     |   1    |      -      |  2  |  -  |  -  |  -  |  -  |
+| 2nd   | +2 |                                |    2     |   2    |      -      |  2  |  -  |  -  |  -  |  -  |
+| 3rd   | +2 | Eldritch Invocations           |    2     |   3    |      2      |  3  |  -  |  -  |  -  |  -  |
+| 4th   | +2 | Ability Score Improvement      |    3     |   3    |      2      |  3  |  -  |  -  |  -  |  -  |
+| 5th   | +3 |                                |    3     |   4    |      2      |  4  |  2  |  -  |  -  |  -  |
+| 6th   | +3 | Master Feature, Indebted Eyes  |    3     |   4    |      2      |  4  |  2  |  -  |  -  |  -  |
+| 7th   | +3 |                                |    3     |   5    |      2      |  4  |  3  |  -  |  -  |  -  |
+| 8th   | +3 | Ability Score Improvement      |    3     |   5    |      2      |  4  |  3  |  -  |  -  |  -  |
+| 9th   | +4 |                                |    3     |   6    |      3      |  4  |  3  |  2  |  -  |  -  |
+| 10th  | +4 | Master Feature, Indebted Hands |    4     |   6    |      3      |  4  |  3  |  2  |  -  |  -  |
+| 11th  | +4 |                                |    4     |   7    |      3      |  4  |  3  |  3  |  -  |  -  |
+| 12th  | +4 | Ability Score Improvement      |    4     |   7    |      3      |  4  |  3  |  3  |  -  |  -  |
+| 13th  | +5 |                                |    4     |   8    |      4      |  4  |  3  |  3  |  1  |  -  |
+| 14th  | +5 | Master Feature, Indebted Brain |    4     |   8    |      4      |  4  |  3  |  3  |  1  |  -  |
+| 15th  | +5 |                                |    4     |   9    |      4      |  4  |  3  |  3  |  2  |  -  |
+| 16th  | +5 | Ability Score Improvement      |    4     |   9    |      4      |  4  |  3  |  3  |  2  |  -  |
 | 17th  | +6 |                                |    4     |   10   |      5      |  4  |  3  |  3  |  3  |  1  |
 | 18th  | +6 | Ability Score Improvement      |    4     |   10   |      5      |  4  |  3  |  3  |  3  |  1  |
 | 19th  | +6 |                                |    4     |   11   |      5      |  4  |  3  |  3  |  3  |  2  |
@@ -26,25 +26,25 @@
 ### Master's Proxy  
 &nbsp;&nbsp;&nbsp;&nbsp;At 1st level, you have struck a deal with a powerful entity. Your master grants you features at 1st level and again at 6th, 10th, and 14th level.  
 &nbsp;&nbsp;&nbsp;&nbsp;This deal is much more personal than a pact, and due to that, your level scales alongside the spellcasting level of your master's.  
-### Spellcasting [PH]  
+### Spellcasting  
 &nbsp;&nbsp;&nbsp;&nbsp;The power of your master is a bit more special than most spellcasters. Instead of taking spells from a predetermined list, your master chooses what spell list you get. It may be a custom spell list, or simply a spell list from a pre-existing class. You may have multiple spell lists, if the DM agrees.  
     **Cantrips**   
-&nbsp;&nbsp;&nbsp;&nbsp;At 1st level, you know two cantrips of your choice from the artificer spell list. At higher levels, you learn additional artificer cantrips of your choice, as shown in the Cantrips Known column of the Artificer table.  
+&nbsp;&nbsp;&nbsp;&nbsp;At 1st level, you know two cantrips of your choice from a spell list(s) of your master's choice. At higher levels, you learn additional cantrips of your choice from the same spell list(s), as shown in the Cantrips Known column of the Indebted Servant table.  
     **Spell Slots**  
-&nbsp;&nbsp;&nbsp;&nbsp;The Sorcerer table shows how many spell slots you have to cast your sorcerer spells of 1st level and higher. To cast one of these sorcerer spells, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest.  
+&nbsp;&nbsp;&nbsp;&nbsp;The Indebted Servant table shows how many spell slots you have to cast your indebted servant spells of 1st level and higher. To cast one of these indebted servant spells, you must expend a slot of the spell's level or higher. You regain all expended spell slots when you finish a long rest.  
 &nbsp;&nbsp;&nbsp;&nbsp;For example, if you know the 1st-level spell burning hands and have a 1st-level and a 2nd-level spell slot available, you can cast burning hands using either slot.  
     **Spells Known of 1st Level and Higher**  
-&nbsp;&nbsp;&nbsp;&nbsp;You know two 1st-level spells of your choice from the sorcerer spell list.  
-&nbsp;&nbsp;&nbsp;&nbsp;The Spells Known column of the Sorcerer table shows when you learn more sorcerer spells of your choice. Each of these spells must be of a level for which you have spell slots. For instance, when you reach 3rd level in this class, you can learn one new spell of 1st or 2nd level.  
-&nbsp;&nbsp;&nbsp;&nbsp;Additionally, when you gain a level in this class, you can choose one of the sorcerer spells you know and replace it with another spell from the sorcerer spell list, which also must be of a level for which you have spell slots.  
+&nbsp;&nbsp;&nbsp;&nbsp;You know two 1st-level spells of your choice from a spell list of your master's choice.  
+&nbsp;&nbsp;&nbsp;&nbsp;The Spells Known column of the Indebted Servant table shows when you learn more indebted servant spells of your choice. Each of these spells must be of a level for which you have spell slots. For example, if you are a 5th-level indebted servant, you have four 1st-level and two 2nd-level spell slots.  
+&nbsp;&nbsp;&nbsp;&nbsp;Additionally, when you gain a level in this class, you can choose one of the indebted servant spells you know and replace it with another spell from a spell list of your master's choice, which also must be of a level for which you have spell slots.  
     **Spellcasting Ability**  
-&nbsp;&nbsp;&nbsp;&nbsp;Your spellcasting ability is determined by your master. Your master may be versed in the art of deception, leading you to mimic their charismatic actions. Or your master may be a researcher of the arcane, forcing you as-well to study and memorize the magical art. In addition, you use your spellcasting modifier when setting the saving throw DC for an artificer spell you cast and when making an attack roll with one.  
-  Spell save DC = 8 + your proficiency bonus + your spellcasting modifier  
-  Spell attack modifier = your proficiency bonus + your spellcasting modifier  
+&nbsp;&nbsp;&nbsp;&nbsp;Your spellcasting ability is determined by your master. Your master may be versed in the art of deception, leading you to mimic their charismatic actions. Or your master may be a researcher of the arcane, forcing you as-well to study and memorize the magical art. In addition, you use your spellcasting modifier when setting the saving throw DC for an indebted servant spell you cast and when making an attack roll with one.  
+&nbsp;&nbsp;&nbsp;&nbsp;Spell save DC = 8 + your proficiency bonus + your spellcasting modifier  
+&nbsp;&nbsp;&nbsp;&nbsp;Spell attack modifier = your proficiency bonus + your spellcasting modifier  
 
 ### Eldritch Invocations  
-&nbsp;&nbsp;&nbsp;&nbsp;In your eternal servitude, your master has granted you Eldritch Invocations, fragments of forbidden power that imbue you with an abiding magical ability.
-&nbsp;&nbsp;&nbsp;&nbsp;At 2nd level, you gain two eldritch invocations of your choice. When you gain certain servant levels, you gain additional invocations of your choice, as shown in the Invocations Known column of the Servant table. A level prerequisite refers to your level in this class.  
+&nbsp;&nbsp;&nbsp;&nbsp;In your eternal servitude, your master has granted you Eldritch Invocations, fragments of forbidden power that imbue you with an abiding magical ability.  
+&nbsp;&nbsp;&nbsp;&nbsp;At 3rd level, you gain two eldritch invocations of your choice. When you gain certain servant levels, you gain additional invocations of your choice, as shown in the Invocations Known column of the Servant table. A level prerequisite refers to your level in this class.  
 &nbsp;&nbsp;&nbsp;&nbsp;Additionally, when you gain a level in this class, you can choose one of the invocations you know and replace it with another invocation that you could learn at that level.  
 
 ### Ability Score Improvement
@@ -63,6 +63,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;If you are already concentrating on a spell, you can maintain concentration on both spells simultaneously. You must roll two concentration saving throws to maintain your concentration, and if either one of them fails, you lose concentration on both spells.  
 &nbsp;&nbsp;&nbsp;&nbsp;If you have "Focused Casting" or a similar feature, you instead only have to make one concentration saving throw, however you lose your master's spellcasting modifier bonus. You still lose concentration on both spells if you fail the saving throw.  
 
-### Indebted Reactions
+### Indebted Reflexes
 &nbsp;&nbsp;&nbsp;&nbsp;Starting at 20th level, both you and your master gain an additional reaction each turn.  
 &nbsp;&nbsp;&nbsp;&nbsp;Additionally, if both of you are willing, you or your master may use the other's reaction for their own reaction.  
