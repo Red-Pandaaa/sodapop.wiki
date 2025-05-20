@@ -1,1 +1,1 @@
-[Landing Page](https://github.com/Red-Pandaaa/sodapop/wiki) | Classes | Subclasses | [Spells](https://github.com/Red-Pandaaa/sodapop/wiki/Spells) | Items | Feats
+[Landing Page](https://github.com/Red-Pandaaa/sodapop/wiki) | [Classes](https://github.com/Red-Pandaaa/sodapop/wiki/Subclasses) | [Subclasses](https://github.com/Red-Pandaaa/sodapop/wiki/Subclasses) | [Spells](https://github.com/Red-Pandaaa/sodapop/wiki/Spells) | Items | Feats
