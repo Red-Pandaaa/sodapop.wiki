@@ -10,4 +10,4 @@ _5th-level transmutation_
 &nbsp;&nbsp;&nbsp;&nbsp;_**At Higher Levels:** When you cast this spell using a spell slot of 6th level or higher, the fire damage increases by 2d6 for each slot level above 5th._
 #####  _Spell Lists: Sorcerer, Wizard_  
   
-_Note: This was previously called "Ados' Lake of Lava"._
+_This spell was previously called "Ados' Lake of Lava"._
