@@ -1,1 +1,1 @@
-hii! im the footer!
+[test](https://www.dandwiki.com/wiki/Dellmudes_Hammer_(5e_Spell))
