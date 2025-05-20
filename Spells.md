@@ -1,0 +1,1 @@
+Spells testing page. Will hold the spells in the future
