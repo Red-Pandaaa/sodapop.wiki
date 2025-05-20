@@ -1,5 +1,5 @@
 [**Homepage**](https://github.com/Red-Pandaaa/sodapop/wiki)  
-[Classes](https://github.com/Red-Pandaaa/sodapop/wiki/Subclasses)  
+[Classes](https://github.com/Red-Pandaaa/sodapop/wiki/Classes)  
 [Subclasses](https://github.com/Red-Pandaaa/sodapop/wiki/Subclasses)  
 [Spells](https://github.com/Red-Pandaaa/sodapop/wiki/Spells)  
 [Items](https://github.com/Red-Pandaaa/sodapop/wiki/Items)  
