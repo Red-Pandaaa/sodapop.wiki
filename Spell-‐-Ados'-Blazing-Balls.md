@@ -1,5 +1,6 @@
 ### Ados' Blazing Balls  
 _6th-level evocation_  
+  
 **Casting Time:** 1 Action  
 **Range:** 250 feet  
 **Components:** V, S, M (a small steel ball)  
