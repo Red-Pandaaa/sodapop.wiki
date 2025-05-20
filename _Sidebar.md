@@ -1,6 +1,6 @@
-## [Mainpage](https://github.com/Red-Pandaaa/sodapop/wiki)  
-testing  
+[**Homepage**](https://github.com/Red-Pandaaa/sodapop/wiki)  
+[Classes](https://github.com/Red-Pandaaa/sodapop/wiki/Subclasses)  
+[Subclasses](https://github.com/Red-Pandaaa/sodapop/wiki/Subclasses)  
 [Spells](https://github.com/Red-Pandaaa/sodapop/wiki/Spells)  
-wawa  
-wawa3  
-**wa**  
+[Items](https://github.com/Red-Pandaaa/sodapop/wiki/Items)  
+[Feats](https://github.com/Red-Pandaaa/sodapop/wiki/Feats)  
