@@ -1,4 +1,4 @@
-[**Homepage**](https://github.com/Red-Pandaaa/sodapop/wiki)  
+##### [**Homepage**](https://github.com/Red-Pandaaa/sodapop/wiki)  
 [Classes](https://github.com/Red-Pandaaa/sodapop/wiki/Classes)  
 [Subclasses](https://github.com/Red-Pandaaa/sodapop/wiki/Subclasses)  
 [Spells](https://github.com/Red-Pandaaa/sodapop/wiki/Spells)  
