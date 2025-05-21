@@ -2,41 +2,57 @@
 Wiki for Dungeons and Dragons homebrew that I have created  
 As always, check in with your DM first before using anything here
 
-## Table of Contents
-#### **Classes:**
-- [[Sidekick - Indebted Servant|Sidekick-Class-‐-Indebted-Servant]]
+## **Classes:**  
+##### Sidekick  
+- [[Indebted Servant|Sidekick-Class-‐-Indebted-Servant]]  
+## **Subclasses:**
+##### Sorcerer
+- [[Phoenix Sorcery (Rework)|Subclass-‐-Phoenix-Sorcery-(Rework)]] 
+- [[Draconic Bloodline (Rework)|Subclass-‐-Draconic-Bloodline-(Rework)]]  
 
-#### **Subclasses:**
-- [Sorcerer - Phoenix Sorcery (Rework)](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Sorcerer%20-%20Phoenix%20Sorcery%20-%20Rework.txt)
-- [Sorcerer - Draconic Bloodline (Rework)](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Sorcerer%20-%20Draconic%20Bloodline%20-%20Rework.txt)
-- [Indebted Servant - Gamil](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Indebted%20Servant%20-%20Gamil.txt)
+##### Indebted Servant
+- [[Servant to Gamil|Subclass-‐-Indebted-Servant-‐-Gamil]]
 
-#### **Spells:**  
-##### Cantrips:
-- [Ados' Dope Shades](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/0th%20-%20Ados'%20Dope%20Shades%20-%20Enchantment.txt) - Enchantment  
-##### 1st Level:
-- [Dominating Rizz](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/1st%20-%20Dominating%20Rizz%20-%20Enchantment.txt) - Enchantment _(Joke Spell)_  
-- [Flame Dagger](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/1st%20-%20Flame%20Dagger%20-%20Conjuration.txt) - Conjuration  
-##### 2nd Level:
-- [Ados' Spectacular Flames](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/2nd%20-%20Ados'%20Spectacular%20Flames%20-%20Evocation.txt) - Evocation
-- [Prismatic Blade](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/2nd%20-%20Prismatic%20Blade%20-%20Illusion.txt) - Illusion
-- [Shield of Carceri](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/2nd%20-%20Shield%20of%20Carceri%20-%20Abjuration.txt) - Abjuration
-##### 3rd Level:
-- [Gamil's Firey Flames](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/3rd%20-%20Gamil's%20Firey%20Flames%20-%20Evocation.txt) - Evocation _(Request)_
-##### 4th Level:
-##### 5th Level:
-- [Magmatic Canyon](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/5th%20-%20Magmatic%20Canyon%20-%20Transmutation.txt) - Transmutation
-##### 6th Level:
-- [Ados' Blazing Balls](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/6th%20-%20Ados'%20Blazing%20Balls%20-%20Evocation.txt) - Evocation _(Name Subject to Change)_
-##### 7th Level:
-##### 8th Level:
-- [Power Word: Gender Dysphoria](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/8th%20-%20Power%20Word%3A%20Gender%20Dysphoria%20-%20Enchantment.txt) - Enchantment _(Request)_
-##### 9th Level:
-- [Nuclear Smite](https://github.com/Red-Pandaaa/sodapop/blob/main/Spells/9th%20-%20Nuclear%20Smite%20-%20Evocation.txt)
+## **Spells:**  
+#### Cantrips
+- [[Ados' Dope Shades|Spell-‐-Ados's-Dope-Shades]]
+#### 1st-Level Spells
+- [[Dominating Rizz|Spell-‐-Dominating-Rizz]]
+- [[Flame Dagger|Spell-‐-Flame-Dagger]]
+#### 2nd-Level Spells
+- [[Ados' Spectacular Flames|Spell-‐-Ados'-Spectacular-Flames]] 
+- [[Flame Shackles|Spell-‐-Flame-Shackles]]
+- [[Prismatic Blade|Spell-‐-Prismatic-Blade]]
+- [[Shield of Carceri|Spell-‐-Shield-of-Carceri]]
+#### 3rd-Level Spells
+- [[Gamil's Firey Flames|Spell-‐-Gamil's-Firey-Flames]]
+#### 4th-Level Spells  
+&nbsp;&nbsp;&nbsp;&nbsp;_Nobody here but us chickens!_
+#### 5th-Level Spells
+- [[Magmatic Canyon|Spell-‐-Magmatic-Canyon]]
+#### 6th-Level Spells
+- [[Ados' Blazing Balls|Spell-‐-Ados'-Blazing-Balls]]
 
-***
+[Make sure to change the name and link *here* when its changed on its own page]: #
 
-#### Notes:
-##### Indebted Servant:
-- This is a class I made for a specific character. The idea of this class is that this sidekick entered into a semi-pact with a player character, referred to as a "Master".
-- If you use this class, I recommend creating a subclass _specifically tailored_ for the player character that the sidekick would be indebted to. That's the idea that I build the Gamil master for.  
+#### 7th-Level Spells
+&nbsp;&nbsp;&nbsp;&nbsp;_Nobody here but us chickens!_
+#### 8th-Level Spells
+- [[Power Word: Gender Dysphoria|Spell-‐-Power-Word:-Gender-Dysphoria]]
+#### 9th-Level Spells
+- [[Nuclear Smite|Spell-‐-Nuclear-Smite]]
+
+## Items:
+#### Uncommon
+- [[Magical box of Banking|Uncommon-Item-‐-Magical-Box-of-Banking]]
+
+## Feats:
+#### Artificer 
+- [[Homonculus Sidekick|Feat-‐-Homunculus-Sidekick]]
+___
+<details>
+  <summary><i>Notes</i></summary>
+  <i>&nbsp;&nbsp;&nbsp;&nbsp;If anything is missing or links improperly, put in an issue. I unfortunately cant transclude pages (or don't know how to). There may be some inconsistencies, and I apologize for it.</i>
+</details>
+
+
