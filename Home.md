@@ -4,7 +4,7 @@ As always, check in with your DM first before using anything here
 
 ## Table of Contents
 #### **Classes:**
-- [Sidekick - Indebted Servant](https://github.com/Red-Pandaaa/sodapop/blob/main/Classes/Sidekick%20-%20Indebted%20Servant.txt)
+- [[Sidekick - Indebted Servant|Sidekick-Class-‐-Indebted-Servant]]
 
 #### **Subclasses:**
 - [Sorcerer - Phoenix Sorcery (Rework)](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Sorcerer%20-%20Phoenix%20Sorcery%20-%20Rework.txt)
