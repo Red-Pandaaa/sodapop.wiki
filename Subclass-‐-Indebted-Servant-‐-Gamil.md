@@ -1,4 +1,5 @@
-# Indebted Servant - Gamil
+# Servant to Gamil
+_[Indebted Servant Class](https://github.com/Red-Pandaaa/sodapop/wiki/Sidekick-Class-%E2%80%90-Indebted-Servant)_  
 | Level | Forged Spells                             |
 |:-----:|:------------------------------------------|
 | 1st   | Burning Hands, Compelled Duel, Mending    |
@@ -26,3 +27,11 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Starting at 14th level, the firey energy you channel allows you to come back from death. When you have to make a death saving throw at the start of your turn, you can instead spring back to your feet with a burst of firey energy. You regain hit points equal to half your hit point maximum, and then you stand up if you so choose. Each creature of your choice that is within 10 feet of you takes fire damage equal to 1d8 x your charisma modifier, and is blinded until the end of the current turn.  
 &nbsp;&nbsp;&nbsp;&nbsp;Aditionally, if your master has Mantle of Flame active, you deal additional fire damage equal to 1d6 x your master's charisma modifier  
 &nbsp;&nbsp;&nbsp;&nbsp;Once you use this feature, you can’t use it again until you finish a long rest.   
+
+<details>
+  <summary><i>Homebrew Notes</i></summary>
+<i>
+&nbsp;&nbsp;&nbsp;&nbsp;I don't suggest you actually use this subclass, and instead implore you to create your own. Of course, feel free to take inspiration from this if you'd like, I cant stop you. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;For this, you are indebted to dwarven blacksmith, oathbound to the forge, who is also a phoenix sorcerer. Very specific stuff I know, its odd.
+</i>
+</details>
