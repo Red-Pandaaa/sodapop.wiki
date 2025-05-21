@@ -1,3 +1,5 @@
-[Sorcerer - Phoenix Sorcery (Rework)](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Sorcerer%20-%20Phoenix%20Sorcery%20-%20Rework.txt)  
-    [Sorcerer - Draconic Bloodline (Rework)](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Sorcerer%20-%20Draconic%20Bloodline%20-%20Rework.txt)  
-    [Indebted Servant - Gamil](https://github.com/Red-Pandaaa/sodapop/blob/main/Subclasses/Indebted%20Servant%20-%20Gamil.txt)
+### Sorcerer
+- [Phoenix Sorcery (Rework)](https://github.com/Red-Pandaaa/sodapop/wiki/Subclass-%E2%80%90-Phoenix-Sorcery-(Rework))  
+- [Draconic Bloodline (Rework)](https://github.com/Red-Pandaaa/sodapop/wiki/Subclass-%E2%80%90-Draconic-Bloodline-(Rework)) 
+### Indebted Servant 
+- [Servant to Gamil](https://github.com/Red-Pandaaa/sodapop/wiki/Subclass-‐-Indebted-Servant-‐-Gamil)
