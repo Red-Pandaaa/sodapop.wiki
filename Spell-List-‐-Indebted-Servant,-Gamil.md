@@ -20,19 +20,21 @@
 [Heroism](http://dnd5e.wikidot.com/spell:heroism)|Enchantment|1 Action|Touch|Concentration, up to 1 minute|V, S|
 [Searing Smite](http://dnd5e.wikidot.com/spell:searing-smite)|Evocation|1 Bonus Action|Self|Concentration, up to 1 minute|V|
 ### 2nd level  
-[Ados' Spectacular Flame](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Ados'-Spectacular-Flames)[<sup>[HB]</sup>](#hb)  
-[Aganazzar's Scorcher](http://dnd5e.wikidot.com/spell:aganazzars-scorcher)  
-[Continual Flame](http://dnd5e.wikidot.com/spell:continual-flame)  
-[Dragon's Breath](http://dnd5e.wikidot.com/spell:dragons-breath)   
-[Flame Blade](http://dnd5e.wikidot.com/spell:flame-blade)   
-[Flame Shackles](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Flame-Shackles)[<sup>[HB]</sup>](#hb)  
-[Flaming Sphere](http://dnd5e.wikidot.com/spell:flaming-sphere)  
-[Locate Object](http://dnd5e.wikidot.com/spell:locate-object)   
-[Magic Weapon](http://dnd5e.wikidot.com/spell:magic-weapon)   
-[Pyrotechnics](http://dnd5e.wikidot.com/spell:pyrotechnics)  
-[Prismatic Blade](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Prismatic-Blade)[<sup>[HB]</sup>](#hb)  
-[Shield of Carceri](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Shield-of-Carceri)[<sup>[HB]</sup>](#hb)  
-[Spiritual Weapon](http://dnd5e.wikidot.com/spell:spiritual-weapon)   
+|Spell Name|School|Casting Time|Range|Duration|Components|
+|:---------|:-----|:-----------|:----|:-------|:---------|
+|[Ados' Spectacular Flame](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Ados'-Spectacular-Flames)[<sup>[HB]</sup>](#hb)|Evocation|1 Action|Self (30-foot cone)|Instantaneous|S, M|
+|[Aganazzar's Scorcher](http://dnd5e.wikidot.com/spell:aganazzars-scorcher)|Evocation|1 Action|30 feet|Instantaneous|V, S, M
+|[Continual Flame](http://dnd5e.wikidot.com/spell:continual-flame)|Evocation|1 Action|Touch|Until Dispelled| V, S, M|
+|[Dragon's Breath](http://dnd5e.wikidot.com/spell:dragons-breath)|Transmutation|1 Bonus Action|Touch|Concentration up to 1 minute|V, S, M|
+|[Flame Blade](http://dnd5e.wikidot.com/spell:flame-blade)|Evocation|1 Bonus Action|Self|Concentration up to 10 minutes|V, S, M|
+|[Flame Shackles](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Flame-Shackles)[<sup>[HB]</sup>](#hb)|Evocation|1 Action|60 feet|Concentration up to 1 minute|V, S, M|
+|[Flaming Sphere](http://dnd5e.wikidot.com/spell:flaming-sphere)|Conjuration|1 Action|60 feet|1 hour|V, S, M|
+|[Locate Object](http://dnd5e.wikidot.com/spell:locate-object)|Divination|1 Action|Self|Concentration up to 10 minuets|V, S, M|
+|[Magic Weapon](http://dnd5e.wikidot.com/spell:magic-weapon)|Transmutation|1 Bonus Action|Touch|Concentration up to 1 hour|V, S, M|
+|[Pyrotechnics](http://dnd5e.wikidot.com/spell:pyrotechnics)|Transmutation|1 Action|60 feet|Instantaneous|V, S|
+|[Prismatic Blade](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Prismatic-Blade)[<sup>[HB]</sup>](#hb)|Illusion|1 Bonus Action|Self|Concentration up to 1 minute|V, S|
+|[Shield of Carceri](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Shield-of-Carceri)[<sup>[HB]</sup>](#hb)|Abjuration|1 Action|Self|1 Hour|V, S, M|
+|[Spiritual Weapon](http://dnd5e.wikidot.com/spell:spiritual-weapon)|Evocation|1 Bonus Action|60 feet|1 minutes|V, S|
 ### 3rd level  
 [Elemental Weapon](http://dnd5e.wikidot.com/spell:elemental-weapon)   
 [Fireball](http://dnd5e.wikidot.com/spell:fireball)  
