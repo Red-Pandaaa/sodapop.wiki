@@ -94,9 +94,10 @@ ___
 > |STR|DEX|CON|INT|WIS|CHA|
 > |:---:|:---:|:---:|:---:|:---:|:---:|
 > |19 (+4)|14 (+2)|17 (+3)|x (+x)|x (+x)|x (+x)|
-> ___
+> 
 > - **Damage Resistances** acid, cold, fire, lightning, poison
-> - **Senses** passive Perception 5
+> - **Condition Immunities** charmed, frightened, poisoned
+> - **Senses** Blindsight 30ft., Darkvision 120ft. 
 > ___
 > ### Actions
 > ***Multiattack.*** You make a number of Bite, Slash, or Whip attacks equal to your charisma modifier.
