@@ -66,3 +66,13 @@
 ### Indebted Reflexes
 &nbsp;&nbsp;&nbsp;&nbsp;Starting at 20th level, both you and your master gain an additional reaction each turn.  
 &nbsp;&nbsp;&nbsp;&nbsp;Additionally, if both of you are willing, you or your master may use the other's reaction for their own reaction.  
+  
+<details>
+  <summary><i>Homebrew Notes</i></summary>
+<i>
+&nbsp;&nbsp;&nbsp;&nbsp;This is a class I made for a specific character. The idea of this class is that this sidekick entered into a semi-pact with a player character, referred to as a "Master". <br>
+&nbsp;&nbsp;&nbsp;&nbsp;If you use this class, I recommend creating a subclass specifically tailored for the player character that the sidekick would be indebted to. That's the idea that I build "Servant to Gamil" for.
+</i>
+</details>
+
+
