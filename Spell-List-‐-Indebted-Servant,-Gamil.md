@@ -26,7 +26,7 @@
 |[Continual Flame](http://dnd5e.wikidot.com/spell:continual-flame)|_Evocation_|1 Action|Touch|Until Dispelled| V, S, M|
 |[Dragon's Breath](http://dnd5e.wikidot.com/spell:dragons-breath)|_Transmutation_|1 Bonus Action|Touch|Concentration up to 1 minute|V, S, M|
 |[Flame Blade](http://dnd5e.wikidot.com/spell:flame-blade)|_Evocation_|1 Bonus Action|Self|Concentration up to 10 minutes|V, S, M|
-|[Flame Shackles](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Flame-Shackles)[<sup>[HB]</sup>](#hb)|Evocation|1 Action|60 feet|Concentration up to 1 minute|V, S, M|
+|[Flame Shackles](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Flame-Shackles)[<sup>[HB]</sup>](#hb)|_Evocation_|1 Action|60 feet|Concentration up to 1 minute|V, S, M|
 |[Flaming Sphere](http://dnd5e.wikidot.com/spell:flaming-sphere)|_Conjuration_|1 Action|60 feet|1 hour|V, S, M|
 |[Locate Object](http://dnd5e.wikidot.com/spell:locate-object)|_Divination_|1 Action|Self|Concentration up to 10 minuets|V, S, M|
 |[Magic Weapon](http://dnd5e.wikidot.com/spell:magic-weapon)|_Transmutation_|1 Bonus Action|Touch|Concentration up to 1 hour|V, S, M|
