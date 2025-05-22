@@ -70,8 +70,8 @@
 |Spell Name|School|Casting Time|Range|Duration|Components|
 |:---------|:-----|:-----------|:----|:-------|:---------|
 |[Fire Storm](http://dnd5e.wikidot.com/spell:fire-storm)|_Evocation_|1 Action|150 feet|Instantaneous|V, S|
-|[Mordenkainen's Sword](http://dnd5e.wikidot.com/spell:mordenkainens-sword)_Evocation_|1 Action|60 feet|Concentration up to 1 minute|V, S, M|
-|[Prismatic Spray](http://dnd5e.wikidot.com/spell:prismatic-spray)|_Evocation)|1 Action|Self (60-foot cone)|Instantaneous|V, S|
+|[Mordenkainen's Sword](http://dnd5e.wikidot.com/spell:mordenkainens-sword)|_Evocation_|1 Action|60 feet|Concentration up to 1 minute|V, S, M|
+|[Prismatic Spray](http://dnd5e.wikidot.com/spell:prismatic-spray)|_Evocation_|1 Action|Self (60-foot cone)|Instantaneous|V, S|
 |[Regenerate](http://dnd5e.wikidot.com/spell:regenerate)|_Transmutation_|1 minute|Touch|1 hour|V, S, M|
 |[Resurrection](http://dnd5e.wikidot.com/spell:resurrection)|_Necromancy_|1 hour|Touch|Instantaneous|V, S, M|
 ### 8th level
