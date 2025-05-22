@@ -2,26 +2,26 @@
 # Indebted Servant
 | Level |Proficiency<br/>Bonus|Class Features|Cantrips<br/>Known|Spells<br/>Known|Invocations<br/>Known|1st|2nd|3rd|4th|5th|
 |:------|:--:|:-------------------------------|:--------:|:------:|:-----------:|:---:|:---:|:---:|:---:|:---:|
-| 1st   | +2 | Master's Proxy, Spellcasting   |    2     |   1    |      -      |  2  |  -  |  -  |  -  |  -  |
+| 1st   | +2 |[Master's Proxy](#masters-proxy), [Spellcasting](#spellcasting)|    2     |   1    |      -      |  2  |  -  |  -  |  -  |  -  |
 | 2nd   | +2 |                                |    2     |   2    |      -      |  2  |  -  |  -  |  -  |  -  |
-| 3rd   | +2 | Eldritch Invocations           |    2     |   3    |      2      |  3  |  -  |  -  |  -  |  -  |
-| 4th   | +2 | Ability Score Improvement      |    3     |   3    |      2      |  3  |  -  |  -  |  -  |  -  |
+| 3rd   | +2 |[Eldritch Invocations](#eldritch-invocations)|    2     |   3    |      2      |  3  |  -  |  -  |  -  |  -  |
+| 4th   | +2 |[Ability Score Improvement](#ability-score-improvement)|    3     |   3    |      2      |  3  |  -  |  -  |  -  |  -  |
 | 5th   | +3 |                                |    3     |   4    |      2      |  4  |  2  |  -  |  -  |  -  |
-| 6th   | +3 | Master Feature, Indebted Eyes  |    3     |   4    |      2      |  4  |  2  |  -  |  -  |  -  |
-| 7th   | +3 |                                |    3     |   5    |      2      |  4  |  3  |  -  |  -  |  -  |
-| 8th   | +3 | Ability Score Improvement      |    3     |   5    |      2      |  4  |  3  |  -  |  -  |  -  |
+| 6th   | +3 | Master Feature                 |    3     |   4    |      2      |  4  |  2  |  -  |  -  |  -  |
+| 7th   | +3 |[Indebted Eyes](#indebted-eyes) |    3     |   5    |      2      |  4  |  3  |  -  |  -  |  -  |
+| 8th   | +3 |[Ability Score Improvement](#ability-score-improvement)|    3     |   5    |      2      |  4  |  3  |  -  |  -  |  -  |
 | 9th   | +4 |                                |    3     |   6    |      3      |  4  |  3  |  2  |  -  |  -  |
-| 10th  | +4 | Master Feature, Indebted Hands |    4     |   6    |      3      |  4  |  3  |  2  |  -  |  -  |
-| 11th  | +4 |                                |    4     |   7    |      3      |  4  |  3  |  3  |  -  |  -  |
-| 12th  | +4 | Ability Score Improvement      |    4     |   7    |      3      |  4  |  3  |  3  |  -  |  -  |
+| 10th  | +4 | Master Feature                 |    4     |   6    |      3      |  4  |  3  |  2  |  -  |  -  |
+| 11th  | +4 |[Indebted Hands](#indebted-hands)|    4     |   7    |      3      |  4  |  3  |  3  |  -  |  -  |
+| 12th  | +4 |[Ability Score Improvement](#ability-score-improvement)|    4     |   7    |      3      |  4  |  3  |  3  |  -  |  -  |
 | 13th  | +5 |                                |    4     |   8    |      4      |  4  |  3  |  3  |  1  |  -  |
-| 14th  | +5 | Master Feature, Indebted Brain |    4     |   8    |      4      |  4  |  3  |  3  |  1  |  -  |
-| 15th  | +5 |                                |    4     |   9    |      4      |  4  |  3  |  3  |  2  |  -  |
-| 16th  | +5 | Ability Score Improvement      |    4     |   9    |      4      |  4  |  3  |  3  |  2  |  -  |
+| 14th  | +5 | Master Feature                 |    4     |   8    |      4      |  4  |  3  |  3  |  1  |  -  |
+| 15th  | +5 |[Indebted Brain](#indebted-brain)|    4     |   9    |      4      |  4  |  3  |  3  |  2  |  -  |
+| 16th  | +5 |[Ability Score Improvement](#ability-score-improvement)|    4     |   9    |      4      |  4  |  3  |  3  |  2  |  -  |
 | 17th  | +6 |                                |    4     |   10   |      5      |  4  |  3  |  3  |  3  |  1  |
-| 18th  | +6 | Ability Score Improvement      |    4     |   10   |      5      |  4  |  3  |  3  |  3  |  1  |
+| 18th  | +6 |[Ability Score Improvement](#ability-score-improvement)|    4     |   10   |      5      |  4  |  3  |  3  |  3  |  1  |
 | 19th  | +6 |                                |    4     |   11   |      5      |  4  |  3  |  3  |  3  |  2  |
-| 20th  | +6 | Indebted Reactions             |    4     |   11   |      5      |  4  |  3  |  3  |  3  |  2  |
+| 20th  | +6 |[Indebted Reflexes](#indebted-reflexes)|    4     |   11   |      5      |  4  |  3  |  3  |  3  |  2  |
 
 ### Master's Proxy  
 &nbsp;&nbsp;&nbsp;&nbsp;At 1st level, you have struck a deal with a powerful entity. Your master grants you features at 1st level and again at 6th, 10th, and 14th level.  
@@ -51,15 +51,15 @@
 &nbsp;&nbsp;&nbsp;&nbsp;When you reach 4th level, and again at 8th, 10th, 12th, 16th, and 18th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can't increase an ability score above 20 using this feature.  
 
 ### Indebted Eyes  
-&nbsp;&nbsp;&nbsp;&nbsp;Starting at 6th level, your master may tap into your senses temporarily. Your master may spend an action and perceive through your senses until the end of their turn. As long as you are on the same plane of existence as your master, your master can use their bonus action on subsequent turns to maintain this connection, extending the duration until the end of their next turn. While perceiving through your senses, they benefit from any special senses possessed by you, and they are blinded and deafened to their own surroundings.  
+&nbsp;&nbsp;&nbsp;&nbsp;Starting at 7th level, your master may tap into your senses temporarily. Your master may spend an action and perceive through your senses until the end of their turn. As long as you are on the same plane of existence as your master, your master can use their bonus action on subsequent turns to maintain this connection, extending the duration until the end of their next turn. While perceiving through your senses, they benefit from any special senses possessed by you, and they are blinded and deafened to their own surroundings.  
 &nbsp;&nbsp;&nbsp;&nbsp;If your master is willing, you may also spend an action and perceive through your master's senses, following the same rules as above.  
 
 ### Indebted Hands  
-&nbsp;&nbsp;&nbsp;&nbsp;Starting at 10th level, your master may now channel spells through you. When your master casts a spell with a range of touch, they may choose to spend your reaction and have you deliver it instead, if you are willing. You must be within 120 feet of your master for this.  
+&nbsp;&nbsp;&nbsp;&nbsp;Starting at 11th level, your master may now channel spells through you. When your master casts a spell with a range of touch, they may choose to spend your reaction and have you deliver it instead, if you are willing. You must be within 120 feet of your master for this.  
 &nbsp;&nbsp;&nbsp;&nbsp;Additionally, if you are to cast a spell against your master, they have the option to succeed or fail the throw without rolling, and if you cast a spell that requires a saving throw or take half damage, your master instead takes no damage on a success. Additionally, if you heal your master, they receive the maximum healing possible.  
 
 ### Indebted Brain
-&nbsp;&nbsp;&nbsp;&nbsp;Starting at 14th level, your master may borrow your brain for a bit. When your master concentrates on a spell, they may choose to pass it on to you, as long as you are willing. Your concentration saving throws for spells concentrated on through this feature gain a bonus equal to your spellcasting modifier on your master (For example: If your spellcasting modifier is intelligence, you would use your master's intelligence modifier).   
+&nbsp;&nbsp;&nbsp;&nbsp;Starting at 15th level, your master may borrow your brain for a bit. When your master concentrates on a spell, they may choose to pass it on to you, as long as you are willing. Your concentration saving throws for spells concentrated on through this feature gain a bonus equal to your spellcasting modifier on your master (For example: If your spellcasting modifier is intelligence, you would use your master's intelligence modifier).   
 &nbsp;&nbsp;&nbsp;&nbsp;If you are already concentrating on a spell, you can maintain concentration on both spells simultaneously. You must roll two concentration saving throws to maintain your concentration, and if either one of them fails, you lose concentration on both spells.  
 &nbsp;&nbsp;&nbsp;&nbsp;If you have "Focused Casting" or a similar feature, you instead only have to make one concentration saving throw, however you lose your master's spellcasting modifier bonus. You still lose concentration on both spells if you fail the saving throw.  
 
