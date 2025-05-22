@@ -11,3 +11,4 @@ _6th-level evocation_
 &nbsp;&nbsp;&nbsp;&nbsp;You can refrain from firing the coals after completing the spell, if you wish. Two small coals about the size of sling stones, warm to the touch, appears in your hand. At any time, you or a creature you give a coal to can throw the coal (to a range of 40 feet) or hurl it with a sling (to the sling’s normal range). It explodes on impact, with the same effect as the normal casting of the spell. You can also set the coals down without destroying them. After 1 minute, if either of the coals haven’t already exploded, they disintegrate into ash.  
 &nbsp;&nbsp;&nbsp;&nbsp;_**At Higher Levels:** When you cast this spell using a spell slot of 7th level or higher, the individual coals' damage increases by 1d6, and the combined coals' damage increase by 2d6 for each slot level above 6th._
 ##### _Spell Lists: Sorcerer, Wizard_  
+_This spell was named after Pilotburrito's character_
