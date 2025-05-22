@@ -11,7 +11,7 @@
 |Spell Name|School|Casting Time|Range|Duration|Components|
 |:---------|:-----|:-----------|:----|:-------|:---------|
 |[Ados' Spectacular Flame](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Ados'-Spectacular-Flames)|_Evocation_|1 Action|Self (30-foot cone)|Instantaneous|S, M|
-|[Flame Shackles](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Flame-Shackles)|Evocation|1 Action|60 feet|Concentration up to 1 minute|V, S, M|
+|[Flame Shackles](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Flame-Shackles)|_Evocation_|1 Action|60 feet|Concentration up to 1 minute|V, S, M|
 |[Prismatic Blade](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Prismatic-Blade)|_Illusion_|1 Bonus Action|Self|Concentration up to 1 minute|V, S|
 |[Shield of Carceri](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Shield-of-Carceri)|_Abjuration_|1 Action|Self|1 Hour|V, S, M|
 #### 3rd-Level Spells
