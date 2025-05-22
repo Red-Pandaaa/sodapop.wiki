@@ -18,6 +18,7 @@
 |Spell Name|School|Casting Time|Range|Duration|Components|
 |:---------|:-----|:-----------|:----|:-------|:---------|
 |[Gamil's Firey Flames](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Gamil%27s-Firey-Flames)|_Evocation_|1 Action|60 feet|Instantaneous|S, M|
+|[Russ' Russtacular Revivify](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Russ'-Russtacular-Revivify)|_Necromancy_|1 minute|Touch|Instantaneous|V, S, M|
 #### 4th-Level Spells  
 &nbsp;&nbsp;&nbsp;&nbsp;_Nobody here but us chickens!_
 #### 5th-Level Spells
