@@ -27,7 +27,7 @@
 #### 6th-Level Spells
 |Spell Name|School|Casting Time|Range|Duration|Components|
 |:---------|:-----|:-----------|:----|:-------|:---------|
-|[Ados' Blazing Balls](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Ados'-Blazing-Balls)|_Evocation_|1 Action|250 feet|Instantaneous|V, S, M|
+|[Gamil's Smoldering Coals](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Gamil's-Smoldering-Coals)|_Evocation_|1 Action|250 feet|Instantaneous|V, S, M|
 
 [Make sure to change the name and link *here* when its changed on its own page]: #
 
