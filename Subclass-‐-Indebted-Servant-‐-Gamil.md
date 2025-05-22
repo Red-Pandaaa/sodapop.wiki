@@ -1,5 +1,5 @@
 # Servant to Gamil
-_[Indebted Servant Class](https://github.com/Red-Pandaaa/sodapop/wiki/Sidekick-Class-%E2%80%90-Indebted-Servant)_  
+_[[Indebted Servant Class|Sidekick-Class-‐-Indebted-Servant]]_  
 | Level | Forged Spells                             |
 |:-----:|:------------------------------------------|
 | 1st   | Burning Hands, Compelled Duel, Mending    |
@@ -7,6 +7,8 @@ _[Indebted Servant Class](https://github.com/Red-Pandaaa/sodapop/wiki/Sidekick-C
 | 9th   | Haste, Gamil's Firey Flames               |
 | 13th  | Widogast's Web of Fire, Wall of Fire      |
 | 17th  | Immolation, Steel Wind Strike             |
+
+_[[Spell List|Spell-List-‐-Indebted-Servant,-Gamil]]_
 
 ### Sworn to the Blade:
 &nbsp;&nbsp;&nbsp;&nbsp;Starting at 1st level, you can transform one weapon that you or your master has forged into your pact weapon by performing a special ritual while you hold the weapon. You perform the ritual over the course of 1 hour, which can be done during a short rest.  
