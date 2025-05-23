@@ -3,14 +3,14 @@ Wiki for Dungeons and Dragons homebrew that I have created
 As always, check in with your DM first before using anything here
 
 ## **Classes:**  
-##### Sidekick  
+#### Sidekick  
 - [[Indebted Servant|Sidekick-Class-‐-Indebted-Servant]]  
 ## **Subclasses:**
-##### Sorcerer
+#### Sorcerer
 - [[Phoenix Sorcery (Rework)|Subclass-‐-Phoenix-Sorcery-(Rework)]] 
 - [[Draconic Bloodline (Rework)|Subclass-‐-Draconic-Bloodline-(Rework)]]  
 
-##### Indebted Servant
+#### Indebted Servant
 - [[Servant to Gamil|Subclass-‐-Indebted-Servant-‐-Gamil]]
 
 ## **Spells:**  
