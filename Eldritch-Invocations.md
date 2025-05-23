@@ -4,7 +4,7 @@
 ##### _Prerequisite: The Fathomless patron, Pact of the Blade feature_
 &nbsp;&nbsp;&nbsp;&nbsp;You can create a trident of solidified water using your Pact of the Blade feature. The trident's prongs each have their own sub-prong. The weapon's throw range is doubled, and it returns to the wielder when thrown. When you hit a creature with it, you can expend a spell slot to deal an additional 2d8 cold damage to the target per spell level.
 
-### Children of the underseas
+### Children of the Underseas
 ##### _Prerequisite: The Fathomless patron, Pact of the Chain feature_
 
 &nbsp;&nbsp;&nbsp;&nbsp;When you cast find familiar, and the familiar is a octopus, fish, or sea horse, it gains a flying speed of 40 feet, and can breathe outside of water. If it already has a flying speed, it is increased by 20ft.   
