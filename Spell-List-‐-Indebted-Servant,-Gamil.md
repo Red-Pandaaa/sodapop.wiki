@@ -62,7 +62,7 @@
 ### 6th level  
 |Spell Name|School|Casting Time|Range|Duration|Components|
 |:---------|:-----|:-----------|:----|:-------|:---------|
-|[Ados' Blazing Balls](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Ados'-Blazing-Balls)[<sup>[HB]</sup>](#hb)|_Evocation_|1 Action|250 feet|Instantaneous|V, S, M|
+|[Gamil's Smoldering Coals](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Gamil's-Smoldering-Coals)[<sup>[HB]</sup>](#hb)|_Evocation_|1 Action|250 feet|Instantaneous|V, S, M|
 |[Blade Barrier](http://dnd5e.wikidot.com/spell:blade-barrier)|_Evocation_|1 Action|90 feet|Concentration up to 10 minutes|V, S|
 |[Globe of Invulnerability](http://dnd5e.wikidot.com/spell:globe-of-invulnerability)|_Abjuration_|1 Action|Self (10-foot radius)|Concentration up to 1 minute|V, S, M|
 |[Investiture of Flame](http://dnd5e.wikidot.com/spell:investiture-of-flame)|_Transmutation_|1 Action|Self|Concentration up to 10 minutes|V, S|
