@@ -65,13 +65,16 @@ As always, check in with your DM first before using anything here
 |:---------|:-----|:-----------|:----|:-------|:---------|
 |[Nuclear Smite](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Nuclear-Smite)|_Evocation_|1 Bonus Action|Self|Concentration up to 1 minute|V|
 
-## Items:
-#### Uncommon
-- [[Magical box of Banking|Uncommon-Item-‐-Magical-Box-of-Banking]]
-
 ## Feats:
 #### Artificer 
 - [[Homonculus Sidekick|Feat-‐-Homunculus-Sidekick]]
+
+## Other:
+### Items
+#### Uncommon
+- [[Magical box of Banking|Uncommon-Item-‐-Magical-Box-of-Banking]]
+### [[Eldritch Invocations]]
+
 ___
 <details>
   <summary><i>Notes</i></summary>
