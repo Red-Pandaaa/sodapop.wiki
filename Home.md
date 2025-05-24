@@ -2,10 +2,10 @@
 Wiki for Dungeons and Dragons homebrew that I have created  
 As always, check in with your DM first before using anything here
 
-## **[[Classes]]:**  
+## **Classes:**  
 #### Sidekick  
 - [[Indebted Servant|Sidekick-Class-‐-Indebted-Servant]]  
-## **[[Subclasses]]:**
+## **Subclasses:**
 #### Sorcerer
 - [[Phoenix Sorcery (Rework)|Subclass-‐-Phoenix-Sorcery-(Rework)]] 
 - [[Draconic Bloodline (Rework)|Subclass-‐-Draconic-Bloodline-(Rework)]]  
@@ -13,7 +13,7 @@ As always, check in with your DM first before using anything here
 #### Indebted Servant
 - [[Servant to Gamil|Subclass-‐-Indebted-Servant-‐-Gamil]]
 
-## **[[Spells]]:**  
+## **Spells:**  
 #### Cantrips
 |Spell Name|School|Casting Time|Range|Duration|Components|
 |:---------|:-----|:-----------|:----|:-------|:---------|
@@ -65,12 +65,12 @@ As always, check in with your DM first before using anything here
 |:---------|:-----|:-----------|:----|:-------|:---------|
 |[Nuclear Smite](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Nuclear-Smite)|_Evocation_|1 Bonus Action|Self|Concentration up to 1 minute|V|
 
-## [[Feats]]:
+## Feats:
 #### Artificer 
 - [[Homonculus Sidekick|Feat-‐-Homunculus-Sidekick]]
 
 ## Other:
-### [[Items]]
+### Items
 #### Uncommon
 - [[Magical box of Banking|Uncommon-Item-‐-Magical-Box-of-Banking]]
 ### [[Eldritch Invocations]]
