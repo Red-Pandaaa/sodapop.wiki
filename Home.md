@@ -1,6 +1,6 @@
 # **SodaPop's Dungeons and Dragons Homebrew Wiki**
-Wiki for Dungeons and Dragons homebrew that I have created  
-As always, check in with your DM first before using anything here
+Wiki for Dungeons and Dragons homebrew that I have created.  
+As always, check in with your DM first before using anything here.
 
 ## **Classes:**  
 #### Sidekick  
