@@ -1,1 +1,7 @@
-[**Homepage**](https://github.com/Red-Pandaaa/sodapop/wiki) | [Classes](https://github.com/Red-Pandaaa/sodapop/wiki/Classes) | [Subclasses](https://github.com/Red-Pandaaa/sodapop/wiki/Subclasses) | [Spells](https://github.com/Red-Pandaaa/sodapop/wiki/Spells) | [Items](https://github.com/Red-Pandaaa/sodapop/wiki/Items) | [Feats](https://github.com/Red-Pandaaa/sodapop/wiki/Feats)
+
+**[Homepage](https://github.com/Red-Pandaaa/sodapop/wiki)** | 
+[Classes](https://github.com/Red-Pandaaa/sodapop/wiki#classes) | 
+[Subclasses](https://github.com/Red-Pandaaa/sodapop/wiki#subclasses) | 
+[Spells](https://github.com/Red-Pandaaa/sodapop/wiki#spells) | 
+[Items](https://github.com/Red-Pandaaa/sodapop/wiki#items) | 
+[Feats](https://github.com/Red-Pandaaa/sodapop/wiki#feats) 
