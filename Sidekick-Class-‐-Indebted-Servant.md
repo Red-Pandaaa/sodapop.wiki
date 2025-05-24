@@ -64,8 +64,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;If you have "Focused Casting" or a similar feature, you instead only have to make one concentration saving throw, however you lose your master's spellcasting modifier bonus. You still lose concentration on both spells if you fail the saving throw.  
 
 ### Indebted Reflexes
-&nbsp;&nbsp;&nbsp;&nbsp;Starting at 20th level, both you and your master gain an additional reaction each turn.  
-&nbsp;&nbsp;&nbsp;&nbsp;Additionally, if both of you are willing, you or your master may use the other's reaction for their own reaction.  
+&nbsp;&nbsp;&nbsp;&nbsp;Starting at 20th level, you gain an additional reaction per turn.  
+&nbsp;&nbsp;&nbsp;&nbsp;Additionally, you may use your reaction to grant your master an additional reaction, and vice-versa. This reaction can only be used once per round.  
   
 <details>
   <summary><i>Homebrew Notes</i></summary>
