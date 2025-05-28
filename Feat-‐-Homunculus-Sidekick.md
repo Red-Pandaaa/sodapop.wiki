@@ -1,6 +1,6 @@
 ### Homunculus Sidekick  
 ##### _Prerequisite: 4th Level Artificer, Homunculus Servant infusion_  
-  After rigorous testing, your methods for magically creating a homunculus have evolved. 
+  After rigorous testing, your methods for magically creating a homunculus have evolved: 
 
   - The item used as the heart for your homunculus does not need to be a gem or crystal, or worth 100gp.
     - If you create a homunculus as a sidekick, the item needed as the heart will still be a gem or crystal worth 100gp.
@@ -8,7 +8,7 @@
   - Your Homunculus' Hit Dice are now d6s instead of d4s.
   - Your Homunculus can now speak, read, and write all languages you know.  
 
-Due to your advancements in technology, you can now grant your homunculus sentience
+Due to your advancements in technology, you can now grant your homunculus sentience:
   - When you create a homunculus, you can instead create it as a Sidekick using the rules found starting on page 142 of Tasha's Cauldron of Everything. 
   - You must use the Homunculus Servant stat block found in the infusion for your sidekick
   - Your Homunculus Sidekick's level is equal to your Artificer level
