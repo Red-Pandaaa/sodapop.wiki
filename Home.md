@@ -66,6 +66,10 @@ As always, check in with your DM first before using anything here.
 |[Nuclear Smite](https://github.com/Red-Pandaaa/sodapop/wiki/Spell-%E2%80%90-Nuclear-Smite)|_Evocation_|1 Bonus Action|Self|Concentration up to 1 minute|V|
 
 ## Feats:
+
+- [[Blood Transfusion|Feat-‐-Blood-Transfusion]]
+- [[Dark Arts Initiate|Feat-‐-Dark-Arts-Initiate]]
+
 #### Artificer 
 - [[Homonculus Sidekick|Feat-‐-Homunculus-Sidekick]]
 
