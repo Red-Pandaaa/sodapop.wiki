@@ -19,7 +19,9 @@
 - You shed bright light in a 30-foot radius and dim light for an additional 30 feet.
 - Any creature takes fire damage equal to your Charisma modifier if it hits you with a melee attack from within 5 feet of you or if it touches you.
 - The first time you roll fire damage on your turn, the roll gains a bonus equal to your Charisma modifier. 
+- You ignore the effects of exhaustion.
 - Whenever you deal damage, you can treat fire immunity as resistance.  
+
 &nbsp;&nbsp;&nbsp;&nbsp;You can use this feature once per long rest. To start Mantle of Flame again, you can push past your boundaries and burn up in the process taking 1d6 fire damage and 1 point of exhaustion – You can repeat this ability. The damage increases to 2d8 at 4th level, 3d6 at 8th level, 4d6 at 12th level, 5d6 at 16th level, and 6d6 at 20th level. This damage can't be reduced or prevented in any way.  
   
 ### Phoenix Spark
