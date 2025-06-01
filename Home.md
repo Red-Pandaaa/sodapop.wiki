@@ -77,6 +77,10 @@ As always, check in with your DM first before using anything here.
 ### Items
 #### Uncommon
 - [[Magical box of Banking|Uncommon-Item-‐-Magical-Box-of-Banking]]
+#### Rare
+- [[Apology|Rare-Item-‐-Apology]]
+#### Very Rare
+- [[Last Wish|Very-Rare-Item-‐-Cursed-Amulet-of-Health-and-Healing]]
 ### [[Eldritch Invocations]]
 
 ___
