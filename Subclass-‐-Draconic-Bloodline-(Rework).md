@@ -62,7 +62,8 @@
   </tr>
 </tbody>
 </table>
-&nbsp;&nbsp;&nbsp;&nbsp;You can cast one 1st-level spell of your associated ancestory's element in the Draconic Spells table once without expending a spell slot. Once you cast a spell in this way, you can't do so again until you finish a long rest.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;You can cast one 1st-level spell of your associated ancestory's element in the Draconic Spells table once without expending a spell slot. Once you cast a spell in this way, you can't do so again until you finish a long rest.   
 &nbsp;&nbsp;&nbsp;&nbsp;You can speak, read, and write Draconic. Additionally, whenever you make a Charisma check when interacting with dragons, your proficiency bonus is doubled if it applies to the check.  
   
 ### Draconic Resilience
@@ -70,9 +71,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Additionally, parts of your skin are covered by a thin sheen of dragon-like scales. When you aren't wearing armor, your AC equals 13 + your Dexterity modifier.  
   
 ### Elemental Affinity
-&nbsp;&nbsp;&nbsp;&nbsp;Starting at 6th level, when you cast a spell that deals damage of the type associated with your draconic ancestry, add your Charisma modifier to one damage roll of that spell.   
-&nbsp;&nbsp;&nbsp;&nbsp;If your ancestor is a chromatic dragon: you can spend 1 sorcery point to remove resistance to that damage type on that target for 1 hour.  
-&nbsp;&nbsp;&nbsp;&nbsp;If your ancestor is a metallic dragon: you can spend 1 sorcery point to grant you a target of your choice within 60ft resistance to that damage type for 1 hour.  
+&nbsp;&nbsp;&nbsp;&nbsp;Starting at 6th level, when you cast a spell that deals damage of the type associated with your draconic ancestry, add your Charisma modifier to one damage roll of that spell. Additionally, you may use one of the following features, depending on your ancestry:   
+- **Chromatic.** You can spend 1 sorcery point to remove resistance to that damage type on that target for 1 hour.  
+- **Metallic.** You can spend 1 sorcery point to grant you a target of your choice within 60ft resistance to that damage type for 1 hour.  
   
 ### Dragon Wings
 &nbsp;&nbsp;&nbsp;&nbsp;At 14th level, you gain the ability to sprout a pair of dragon wings from your back, gaining a flying speed equal to your current speed or 40ft, whichever is higher. You can create these wings as a bonus action on your turn. They last until you dismiss them as a bonus action on your turn.  
