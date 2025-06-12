@@ -9,6 +9,7 @@ As always, check in with your DM first before using anything here.
 #### Sorcerer
 - [[Phoenix Sorcery (Rework)|Subclass-‐-Phoenix-Sorcery-(Rework)]] 
 - [[Draconic Bloodline (Rework)|Subclass-‐-Draconic-Bloodline-(Rework)]]  
+- [[Shadow Magic (Rework)|Subclass-‐-Shadow-Magic-(Rework)]]
 
 #### Indebted Servant
 - [[Servant to Gamil|Subclass-‐-Indebted-Servant-‐-Gamil]]
