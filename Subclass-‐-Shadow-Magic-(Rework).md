@@ -12,10 +12,9 @@ At your option, you can pick from or roll on the Shadow Sorcerer Quirks table to
 ### Shadow Sorcerer
 Starting at 1st level, you learn additional spells when you reach certain levels in this class, as shown on the Shadow Spells table. Each of these spells counts as a sorcerer spell for you, but it doesn't count against the number of sorcerer spells you know.
 
-Whenever you gain a sorcerer level, you can replace one spell you gained from this feature with another spell of the same level. The new spell must be an illusion or necromancy spell from the sorcerer, warlock, or wizard spell list.
-**Shadow Spells:**
-|Sorcerer<br>Level| Spells                   |
-|:---:|:------------------------------------:|
+Whenever you gain a sorcerer level, you can replace one spell you gained from this feature with another spell of the same level. The new spell must be an illusion or necromancy spell from the sorcerer, warlock, or wizard spell list.  
+|Level| Shadow Spells            |
+|:---:|:------------------------------------|
 | 1st | Hex, Inflict Wounds                  |
 | 3rd | Darkness, Gentle Repose              |
 | 5th | Animate Dead, Bestow Curse           |
@@ -36,7 +35,8 @@ At 6th level, you gain the ability to call forth a howling creature of darkness 
 - The shadow is size Medium, not Large, and it counts as a monstrosity, not a beast.
 - It appears with a number of temporary hit points equal to half your sorcerer level.
 - It can move through other creatures and objects as if they were difficult terrain. The shadow takes 5 force damage if it ends its turn inside an object.
-- At the start of its turn, the shadow automatically knows its target's location. If the target was hidden, it is no longer hidden from the shadow.
+- At the start of its turn, the shadow automatically knows its target's location. If the target was hidden, it is no longer hidden from the shadow.  
+
 The shadow appears in an unoccupied space of your choice within 30 feet of the target. Roll initiative for the shadow. On its turn, it can move only toward its target by the most direct route, and it can use its action only to attack its target. The shadow can make opportunity attacks, but only against its target. Additionally, while the shadow is within 5 feet of the target, the target has disadvantage on saving throws against any spell you cast. The shadow disappears if it is reduced to 0 hit points, if its target is reduced to 0 hit points, or after 5 minutes.
 
 ### Shadow Walk
