@@ -1,7 +1,7 @@
 ### Dark Arts Initiate
 ##### _Prerequisite: 12th level, spell slots from any class_
 Your training in the dark arts have improved magical capabilities, granting the following benefits:
-- Choose a class: bard, cleric, druid, sorcerer, warlock, or wizard. You learn two spells of your choice from that class's spell list. Both of theese spells must be of a level for which you have spell slots.
+- Choose a class: bard, cleric, druid, sorcerer, warlock, or wizard. You learn two spells of your choice from that class's spell list. Both of these spells must be of a level for which you have spell slots.
 - Your spellcasting ability for these spells is Intelligence, Wisdom, or Charisma (choose when you select this feat).
 - Whenever you gain a level, you can choose one of the spells you know through this feature and replace it with another spell from the same spell list, which also must be of a level for which you have spell slots.  
   
