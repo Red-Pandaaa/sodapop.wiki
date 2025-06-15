@@ -22,7 +22,7 @@
 - You ignore the effects of exhaustion.
 - Whenever you deal damage, you can treat fire immunity as resistance.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;You can use this feature once per long rest. To start Mantle of Flame again, you can push past your boundaries and burn up in the process taking 1d8 fire damage and 1 point of exhaustion – You can repeat this ability. The damage increases to 2d8 at 4th level, 3d8 at 8th level, 4d8 at 12th level, 5d8 at 16th level, and 6d8 at 20th level. This damage can't be reduced or prevented in any way.  
+&nbsp;&nbsp;&nbsp;&nbsp;You can use this feature once per long rest. To activate Mantle of Flame again, you can push past your boundaries and burn up in the process, taking 1d8 fire damage and 1 level of exhaustion. The damage increases to 2d8 at 4th level, 3d8 at 8th level, 4d8 at 12th level, 5d8 at 16th level, and 6d8 at 20th level. This damage can't be reduced or prevented in any way.  
   
 ### Phoenix Spark
 &nbsp;&nbsp;&nbsp;&nbsp;Starting at 6th level, the fiery energy within you grows restless and vengeful. In the face of defeat, it surges outward to preserve you in a fiery roar.  
