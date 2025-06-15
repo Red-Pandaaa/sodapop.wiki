@@ -1,5 +1,9 @@
 # Servant to Gamil
 _[[Indebted Servant Class|Sidekick-Class-‐-Indebted-Servant]]_  
+### Forged Spells  
+&nbsp;&nbsp;&nbsp;&nbsp;Starting at 1st level, you learn additional spells when you reach certain levels in this class, as shown on the Forged Spells table. Each of these spells counts as an indebted servant spell for you, but it doesn't count against the number of indebted servant spells you know.  
+
+&nbsp;&nbsp;&nbsp;&nbsp;Whenever you gain an indebted servant level, you can replace one spell you gained from this feature with another spell of the same level. The new spell must be an evocation spell from the sorcerer, wizard, or servant to gamil spell list.  
 | Level | Forged Spells                             |
 |:-----:|:------------------------------------------|
 | 1st   | Burning Hands, Compelled Duel, Mending    |
@@ -34,6 +38,6 @@ _[[Spell List|Spell-List-‐-Indebted-Servant,-Gamil]]_
   <summary><i>Homebrew Notes</i></summary>
 <i>
 &nbsp;&nbsp;&nbsp;&nbsp;I don't suggest you actually use this subclass, and instead implore you to create your own. Of course, feel free to take inspiration from this if you'd like, I cant stop you. <br>
-&nbsp;&nbsp;&nbsp;&nbsp;For this, you are indebted to dwarven blacksmith, oathbound to the forge, who is also a phoenix sorcerer. Very specific stuff I know, its odd.
+&nbsp;&nbsp;&nbsp;&nbsp;For this, you are indebted to dwarven blacksmith, oathbound to the forge, who is also a phoenix sorcerer.
 </i>
 </details>
