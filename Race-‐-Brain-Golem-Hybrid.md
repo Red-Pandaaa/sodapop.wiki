@@ -35,14 +35,14 @@
 ### Mannequin
 #### &nbsp;&nbsp;&nbsp;&nbsp;**_When a brain golem is formed from weak or modified elder brain tissue, it can result in a creature that resembles a nervous system more than a brain. Instead of returning it to the elder brain, some crafty mind flayers have started fashioning wooden shells for these failed brain golems, transforming them into versatile and durable minions for the colony._**
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Creature Type.** You are a Humanoid, as well as a Construct  
+&nbsp;&nbsp;&nbsp;&nbsp;**Creature Type.** You are a Humanoid, as well as a Construct.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Size.** You are Medium  
+&nbsp;&nbsp;&nbsp;&nbsp;**Size.** You are Medium.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Natural Resilience.** You have resistance to psychic and poison damage, immunity to disease, and you have advantage on saving throws against being paralyzed or poisoned. You don't need to eat, drink, or breathe.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Wooden Shell.** Your shell grants benefits based on the species it was primarily made from. You gain one of the following options of your choice:  
-- Beetle Palm. Whenever you restore hit points, you regain additional hit points equal to your proficiency modifier
+- Beetle Palm. Whenever you restore hit points, you regain additional hit points equal to your proficiency modifier.
 - Bronzewood. While you aren't wearing armor, your base Armor Class is 11 + your Dexterity modifier + your proficiency bonus.
 - Oak. You gain one skill proficiency of your choice, one tool proficiency of your choice, and +5ft of movement speed.
 - Soarwood. You weigh 1/4th as much as normal, and when you are traveling alone for an extended period of time (one hour or more), you can move stealthily at a normal pace.
@@ -52,7 +52,7 @@
 - Calantra. You gain resistance to fire damage.
 - Cedar. You can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena.
 - Chime Oak. You gain resistance to cold damage.
-- Suth. You gain a +1 to your AC when not wearing heavy armour.
+- Suth. You gain a +1 to your AC when not wearing heavy armor.
 - Hiexel. You are immune to poison damage and being poisoned.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**False Appearance.** If you remain motionless, you are indistinguishable from an ordinary object that you resemble.  
@@ -66,7 +66,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Creature Type.** You are considered an Aberration, as well as a Construct.  
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Size.** You are Tiny  
+&nbsp;&nbsp;&nbsp;&nbsp;**Size.** You are Tiny.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Speed.** Your walking speed is 15 feet.  
 
@@ -83,6 +83,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Psionic Spells.** The arcane methods that weave you also grant you some coercive capabilities. You know the Friends cantrip. When you reach 3rd level, you can cast the Command spell once with this trait and regain the ability to do so when you finish a long rest. When you reach 5th level, you can cast the Suggestion spell once and regain the ability to do so when you finish a long rest. You can also cast these spells using any spell slots you have.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Apparent Apparel.** As long as you remain atop a creature's head, you can't be targeted by any attack or other harmful effect; you may be used for the verbal components of the creature's spells, at a limit of once per turn; and tou may communicate telepathically with the creature.  
+&nbsp;&nbsp;&nbsp;&nbsp;**Apparent Apparel.** As long as you remain atop a creature's head, you can't be targeted by any attack or other harmful effect; you may be used for the verbal components of the creature's spells, at a limit of once per turn; and you may communicate telepathically with the creature.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**False Appearance.** If you remain motionless, you are indistinguishable from an ordinary object that you resemble.  
