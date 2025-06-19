@@ -1,5 +1,5 @@
 ## Brain Golem Hybrid
-#### &nbsp;&nbsp;&nbsp;&nbsp;**_Brain Golem are constructs of illithid creation, vile monsters that seek to enslave all of humanity. Rarely, a Brain Golem Hybrid will be made, bridging the gap between aberration and construct. Brain golems typically have no thoughts or ambitions of their own, however sometimes, whether influenced by magic or born of intense emotion, one may sever its connection from the elder brain and journey into the greater world._**  
+#### &nbsp;&nbsp;&nbsp;&nbsp;**_Brain Golem are constructs of illithid creation, vile monsters that seek to enslave all of humanity. Rarely, a Brain Golem Hybrid will be made, bridging the gap between aberration and construct. Brain golems typically have no thoughts or ambitions of their own, however rarely, whether influenced by magic or born of intense emotion, one may sever its connection from the elder brain and journey into the greater world._**  
 
 #### &nbsp;&nbsp;&nbsp;&nbsp;**_Roll on the Brain Golem Hybrid History table or choose an entry to determine what event set your character on the path to adventure. If nothing on the table appeals to you, work with your DM to create an origin story for your character._**
 
@@ -33,7 +33,7 @@
 ***
 
 ### Mannequin
-#### &nbsp;&nbsp;&nbsp;&nbsp;**_When a brain golem is formed from weak or modified elder brain tissue, it may result in a construct that resembles a nervous system more than a brain. Instead of returning it to the elder brain, some crafty mind flayers have started fashioning wooden doll shells for these failed constructs, resulting in a more versatile and durable construct than what the brain could spawn._**
+#### &nbsp;&nbsp;&nbsp;&nbsp;**_When a brain golem is formed from weak or modified elder brain tissue, it can result in a creature that resembles a nervous system more than a brain. Instead of returning it to the elder brain, some crafty mind flayers have started fashioning wooden shells for these failed brain golems, transforming them into versatile and durable minions for the colony._**
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Creature Type.** You are a Humanoid, as well as a Construct  
 
@@ -60,7 +60,7 @@
 ***
 
 ### Hat
-#### &nbsp;&nbsp;&nbsp;&nbsp;**_Generally made by mind flayer arcanists, a hat-type hybrid is the perfect assistant. What this hybrid lacks in physical prowess, it makes up for with mental capability rivaling some of the wisest wizards. An intelligent, neat-undetectable brain golem, perfect for espionage, hat-type hybrids can coerce humans and monsters into doing their bidding, all whilst the colony need not reveal themselves._**
+#### &nbsp;&nbsp;&nbsp;&nbsp;**_Generally created by mind flayer arcanists, a hat-type hybrid is the perfect assistant. What this hybrid lacks in physical prowess, it makes up for with mental capability that rivals the wisest of wizards. An intelligent, near-undetectable illithid, perfect for espionage, hat-type hybrids can coerce humans and monsters into doing their colony's bidding, all whilst the colony hides in the shadows._**
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Additional Ability Score Increase.** Increase two ability scores by 2, but decrease your Strength and Constitution scores by 4 each.  
 
