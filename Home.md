@@ -83,6 +83,8 @@ As always, check in with your DM first before using anything here.
 #### Very Rare
 - [[Last Wish|Very-Rare-Item-‐-Cursed-Amulet-of-Health-and-Healing]]
 ### [[Eldritch Invocations]]
+### Races
+- [[Brain Golem Hybrid|Race-‐-Brain-Golem-Hybrid]]
 
 ___
 <details>
