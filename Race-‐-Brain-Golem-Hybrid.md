@@ -6,13 +6,13 @@
 | d8| Story                                                                                                            |
 |:-:|:-----------------------------------------------------------------------------------------------------------------|
 | 1 | You were created by a rogue illithid and set free, urged to follow your dreams.                                  |
-| 2 | One day, your connection to the elder brain was severed, and you ran away from your colony.                      |
-| 3 | Your memories were wiped by a powerful mage centuries ago. You don't remember anything about your previous life. |
+| 2 | One day, your connection to the elder brain was severed. You ran away from your colony and never looked back.    |
+| 3 | Your memories were wiped by a powerful mage centuries ago, and you remember almost nothing about your previous life. |
 | 4 | You were created by accident and tossed out to rot. Now, you seek to destroy your original colony.               |
 | 5 | You were separated from your colony by accident, and long to return to them.                                     |
-| 6 | Your colony assigned you to complete a top-secret mission.                                                       |
-| 7 | You're the last remaining member of your colony, and you strive to build a new one.                              |
-| 8 | You want to become an elder brain and create more like you.                                                      |
+| 6 | You've been assigned to complete a top-secret mission for your colony.                                           |
+| 7 | You're the last remaining member of your colony, and you desire to create a new one.                             |
+| 8 | You strive to become an elder brain and create more like you.                                                    |
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Ability Score Increase.** Increase one ability score by 2, and increase a different one by 1, or increase three different scores by 1.
 
