@@ -42,18 +42,18 @@
 &nbsp;&nbsp;&nbsp;&nbsp;**Natural Resilience.** You have resistance to psychic and poison damage, immunity to disease, and you have advantage on saving throws against being paralyzed or poisoned. You don't need to eat, drink, or breathe.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Wooden Shell.** Your shell grants benefits based on the species it was primarily made from. You gain one of the following options of your choice:  
-- Beetle Palm. Whenever you restore hit points, you regain additional hit points equal to your proficiency modifier.
-- Bronzewood. While you aren't wearing armor, your base Armor Class is 11 + your Dexterity modifier + your proficiency bonus.
-- Oak. You gain one skill proficiency of your choice, one tool proficiency of your choice, and +5ft of movement speed.
-- Soarwood. You weigh 1/4th as much as normal, and when you are traveling alone for an extended period of time (one hour or more), you can move stealthily at a normal pace.
-- Zalantar. You weigh half as much as normal, and gain a +1 to all saving throws you are proficient in.  
+- **Beetle Palm.** Whenever you restore hit points, you regain additional hit points equal to your proficiency modifier.
+- **Bronzewood.** While you aren't wearing armor, your base Armor Class is 11 + your Dexterity modifier + your proficiency bonus.
+- **Oak.** You gain one skill proficiency of your choice, one tool proficiency of your choice, and +5ft of movement speed.
+- **Soarwood.** You weigh 1/4th as much as normal, and when you are traveling alone for an extended period of time (one hour or more), you can move stealthily at a normal pace.
+- **Zalantar.** You weigh half as much as normal, and gain a +1 to all saving throws you are proficient in.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;Additionally, you gain extra benefits based off of your veneer. Choose one of the following:
-- Calantra. You gain resistance to fire damage.
-- Cedar. You can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena.
-- Chime Oak. You gain resistance to cold damage.
-- Suth. You gain a +1 to your AC when not wearing heavy armor.
-- Hiexel. You are immune to poison damage and being poisoned.  
+- **Calantra.** You gain resistance to fire damage.
+- **Cedar.** You can attempt to hide even when you are only lightly obscured by foliage, heavy rain, falling snow, mist, and other natural phenomena.
+- **Chime Oak.** You gain resistance to cold damage.
+- **Suth.** You gain a +1 to your AC when not wearing heavy armor.
+- **Hiexel.** You are immune to poison damage and being poisoned.  
 
 &nbsp;&nbsp;&nbsp;&nbsp;**False Appearance.** If you remain motionless, you are indistinguishable from an ordinary object that you resemble.  
 
