@@ -85,6 +85,8 @@ As always, check in with your DM first before using anything here.
 ### [[Eldritch Invocations]]
 ### Races
 - [[Brain Golem Hybrid|Race-‐-Brain-Golem-Hybrid]]
+### Backgrounds
+- [[Thrall|Background-‐-Thrall]] (WIP)
 
 ___
 <details>
