@@ -2,13 +2,13 @@
 ### Phoenix Magic
 &nbsp;&nbsp;&nbsp;&nbsp;Starting at 1st level, you learn additional spells when you reach certain levels in this class, as shown on the Phoenix Spells table. Each of these spells counts as a sorcerer spell for you, but it doesn't count against the number of sorcerer spells you know.  
 &nbsp;&nbsp;&nbsp;&nbsp;Whenever you gain a sorcerer level, you can replace one spell you gained from this feature with another spell of the same level. The new spell must be an Evocation spell from the sorcerer, warlock, or wizard spell list.  
-  | Level | Phoenix Spells                                           |
-  |:-----:|:---------------------------------------------------------|
-  |  1st  | Hellish Rebuke, Produce Flame                            |
-  |  3rd  | Flaming Sphere                                           |
-  |  5th  | Flame Stride                                             |
-  |  7th  | Summon Elemental (Fire only)                             |
-  |  9th  | Conjure Elemental (Must have fire resistance or immunity)|
+  | Level | Phoenix Spells                               |
+  |:-----:|:---------------------------------------------|
+  |  1st  | Burning Hands, Hellish Rebuke, Produce Flame |
+  |  3rd  | Aganazzar's Scorcher, Flaming Sphere         |
+  |  5th  | Fireball, Flame Stride                       |
+  |  7th  | Aura of Life, Wall of Fire                   |
+  |  9th  | Immolation, Reincarnate                      |
   
 ### Ignite
 &nbsp;&nbsp;&nbsp;&nbsp;At 1st level, you gain the ability to start fires with a touch. As an action, you can magically ignite a flammable object you touch with your hand—an object such as a torch, a piece of tinder, or the hem of drapes.  
