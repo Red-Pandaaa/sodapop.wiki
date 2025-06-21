@@ -8,10 +8,10 @@ _Some things are missing, some things are unclear, and everything is subject to 
 
 #### &nbsp;&nbsp;&nbsp;&nbsp;_Choose a master, an Elder Brain, or some other Illithid being, and work with your DM to detail the extend of your servitude. Were you brainwashed by your master to serve for eternity? Or did you join them willingly, hoping for great psionic power? Perhaps you are a double-agent for the githyanki, studying Illithid mannerisms and routines to strike them most effectively._
 
-Skill Proficiencies: Pick two: Arcana, Deception, Investigation, Religion, Stealth.  
-Tool Proficiencies: Pick any 2.  
+Skill Proficiencies: Pick two: Arcana, Deception, Investigation, Stealth.  
+Tool Proficiencies: Two of your choice.  
 Languages: Deep Speech, Qualith.  
-Equipment: x, x, a set of robes, pouch containing 5gp.  
+Equipment: x, x, a set of robes, and a pouch containing 5gp.  
   
 ### Features:
 | d4| Master                                                                                                                    |
@@ -58,7 +58,7 @@ Equipment: x, x, a set of robes, pouch containing 5gp.
 | 1 | I keep a locket with a picture of my late master close to my chest at all times.  |
 | 2 | I would lay down my life for my colony.                                           |
 | 3 | I despise the current elder brain, and seek to replace it with my master.         |
-| 4 | I am deeply in love with my master, however I don't know if they reciprocate it.  |
+| 4 | My master gave me a _____. Losing it would devastate me. |
 | 5 | 
 | 6 | 
 
