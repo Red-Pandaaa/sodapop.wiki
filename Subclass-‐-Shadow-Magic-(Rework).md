@@ -22,8 +22,8 @@ Whenever you gain a sorcerer level, you can replace one spell you gained from th
 | 9th | Danse Macabre, Negative Energy Flood |
 
 ### Eyes of the Dark
-From 1st level, you have darkvision with a range of 120 feet.
-Additionally, as a bonus action, you can spend 2 sorcery points to see normally in darkness, both magical and nonmagical, to a distance of 120 feet, for 1 minute.
+From 1st level, you have darkvision with a range of 120 feet.  
+When you reach 3rd level, as a bonus action, you can spend 2 sorcery points to see normally in darkness, both magical and nonmagical, to a distance of 120 feet, for 1 minute.
 
 ### Strength of the Grave
 Starting at 1st level, your existence in a twilight state between life and death makes you difficult to defeat. When damage reduces you to 0 hit points, you can make a Charisma saving throw (DC 5 + the damage taken). On a success, you instead drop to 1 hit point. You can't use this feature if you are reduced to 0 hit points by radiant damage or by a critical hit.
