@@ -2,6 +2,12 @@
 
 ##### _Weapon (maul), Rarity Varies (requires attunement)_
 
+<details>
+  <summary>I don't know how to explain the hammer in words so here's a drawing of it</summary>
+  <img src="https://raw.githubusercontent.com/Red-Pandaaa/sodapop/refs/heads/main/Items/Item%20-%20Varies%20-%20Simulated%20Magic%20Hammer%20Mockup.png" alt="Hammer illustration, annotated with arrows.">
+</details>
+
+
 **Inept (Common).** You can use this hammer as a spellcasting focus.
 
 **Competent (Uncommon).** The Competent hammer has the Inept property. In addition, when you hit with a melee attack using this magic hammer and reduce the target to half of their maximum hit points or below, you gain 3 temporary hit points. This can only trigger once per enemy.
