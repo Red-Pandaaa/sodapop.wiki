@@ -85,6 +85,8 @@ As always, check in with your DM first before using anything here.
 ### [[Eldritch Invocations]]
 ### Races
 - [[Brain Golem Hybrid|Race-‐-Brain-Golem-Hybrid]]
+- [[Foxian|Race-‐-Foxian]]
+- [[Slime Folk|Race-‐-Slime-Folk]]
 ### Backgrounds
 - [[Thrall|Background-‐-Thrall]] (WIP)
 
