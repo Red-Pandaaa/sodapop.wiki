@@ -1,4 +1,4 @@
-# HEAVY WIP
+# HEAVILY WORK-IN-PROGRESS, NOT IN A USABLE STATE!
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Ability Score Increase.** Your Dexterity score increases by 2, your Constitution score increases by 1.
 
