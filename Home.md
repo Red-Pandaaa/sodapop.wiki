@@ -87,6 +87,7 @@ As always, check in with your DM first before using anything here.
 - [[Brain Golem Hybrid|Race-‐-Brain-Golem-Hybrid]]
 - [[Foxian|Race-‐-Foxian]]
 - [[Slime Folk|Race-‐-Slime-Folk]]
+- [[Leipoterran|Race-‐-Leipoterran]]
 ### Backgrounds
 - [[Thrall|Background-‐-Thrall]] (WIP)
 
