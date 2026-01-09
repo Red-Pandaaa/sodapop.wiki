@@ -6,17 +6,17 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Age.** Leipoterrans reach maturity in their early teens and live less than half a century.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Alignment.** [PH] Neutral/good? check feywild stuff
+&nbsp;&nbsp;&nbsp;&nbsp;**Alignment.** A Leipoterran's strong sense of community will cause them to tend towards being lawful. They tend towards good aswell.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Size.** [PH] Small, about 1/4th the size (and weight) of a human
+&nbsp;&nbsp;&nbsp;&nbsp;**Size.** Leipoterrans are typically about a quarter of the height of humans. They stand between 1 and 2 feet tall, and are extremely lightweight, weighing between 30 to 50 pounds. Your size is Small.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Speed.** [PH] 20ft walking, 30ft flying. inability to swim or 10ft.
+&nbsp;&nbsp;&nbsp;&nbsp;**Speed.** Your walking speed is 20 feet.
 
-[PH] flying ability. doesn't work in the cold or if wet, limited use in sunlight dependent on the race. also unusable with armor greater than light, and must be custom-tailored (otherwise it covers the wings)
+&nbsp;&nbsp;&nbsp;&nbsp;**Flight.** Because of your aptitude in flight, your flying speed is 30 feet. You can't use this flying speed if you're wearing medium or heavy armor.
 
-[PH] sunlight vulnerability
+&nbsp;&nbsp;&nbsp;&nbsp;**Thin Wings.** Your wings are thinner and more delicate than most. You can't use your flying speed in extreme cold or if you have been drenched in water within the last 5 minutes. Additionally, in direct sunlight, you can only use your flight in bursts of 10 minutes, requiring resting time equal to the time you spent flying.
 
-[PH] water vulnerability? fuck it sure
+[PH] water vulnerability? fuck it sure. make them worse at swimming too
 
 [PH] better at climbing than the average character
 
