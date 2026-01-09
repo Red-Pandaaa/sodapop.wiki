@@ -18,7 +18,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Thin Wings.** Your wings are thinner and more delicate than most. You can't use your flying speed in extreme cold or if you have been drenched in water within the last 5 minutes. Additionally, in direct sunlight, you can only use your flight in bursts of 10 minutes, requiring resting time equal to the time you spent flying.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Inexperienced Swimmer.** While swimming, each foot of movement costs 1 extra foot, and you have disadvantage on any Strength (Athletics) checks for swimming.
+&nbsp;&nbsp;&nbsp;&nbsp;**Inexperienced Swimmer.** While swimming, each foot of movement costs 1 extra foot (3ft total), and you have disadvantage on any Strength (Athletics) checks for swimming.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Secondary Arms.** You have two slightly smaller secondary arms below your primary pair of arms. The secondary arms can manipulate an object, open or close a door or container, pick up or set down a Tiny object, or wield a weapon that has the light property.
 
