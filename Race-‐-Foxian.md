@@ -1,5 +1,4 @@
 #### &nbsp;&nbsp;&nbsp;&nbsp;_Foxians are said to be synonymous with the quick and the agile. They have lightning-fast reflexes, keen senses, and often cheeky, playful personalities._
-#### &nbsp;&nbsp;&nbsp;&nbsp;_Foxians have a lifespan of 250-450 years, and the median age of death for Foxians is 300 years. , However some have been known to live to be upwards of 450 years old. Similar to canids, chocolate is toxic to Foxians and will make them sick should they consume it._
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Ability Score Increase.** Your Dexterity score increases by 2, your Intelligence score increases by 1.  
 
