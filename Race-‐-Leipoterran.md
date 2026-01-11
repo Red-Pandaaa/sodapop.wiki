@@ -1,6 +1,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Leipoterrans are a species of small, moth-like people, originating from floating villages within the Feywilds. Through accident, determination, or simply "flying too close to the sun", Leipoterrans left the Feywilds and entered the material plane, creating small, grounded villages in the densest of forests.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nowadays, most Leipoterrans live on islands in the sky, in homage to their Feywild-dwelling ancestors, and some have even established trade routes with ground-dwelling societies. In cities, it's not uncommon to see a Leipoterran courier deliver letters directly to people's windows, or a Leipoterran lamplighter lighting up the streets when it gets dark. Some Leipoterrans have found success as mechanics, being able to get into the tight spaces of broken machinery, and being able to fix high-up clockwork without any sort of ladders.
+&nbsp;&nbsp;&nbsp;&nbsp;Nowadays, most Leipoterrans live on islands in the sky, in homage to their Feywild-dwelling ancestors, and some have even established trade routes with ground-dwelling societies. In cities, it's not uncommon to see a Leipoterran courier deliver letters directly to people's windows, or a Leipoterran lamplighter lighting up the streets when it gets dark. Some Leipoterrans have found success as mechanics, being able to squeeze into the tight spaces of broken machinery, and flying up to fix clockwork towers without the need of ladders.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Ability Score Increase.** Your Dexterity score increases by 2.
 
