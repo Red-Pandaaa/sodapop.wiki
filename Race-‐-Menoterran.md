@@ -51,4 +51,4 @@
 **Height Chart:**
 |Base Height|Height Modifier|Height Range|Average Height|Base Weight|Weight Modifier|Weight Range      |Average Weight| 
 |:---------:|:-------------:|:----------:|:------------:|:---------:|:-------------:|:----------------:|:------------:|
-| 1'4"      | +2d4          |1'6" to 2'  | 1'8"         | 35 lbs.   | x 1d4         |36 lbs. to 59 lbs.| 47 lbs.      |
+| 1'4"      | +2d4          |1'6" to 2'  | 1'8"         | 35 lbs.   | x 1d6         |37 lbs. to 83 lbs.| 52 lbs.      |
