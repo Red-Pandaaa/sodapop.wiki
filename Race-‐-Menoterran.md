@@ -38,7 +38,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Compound Eyes.** Due to your large compound eyes, you can let in more light than most, sometimes to your detriment. You have the following traits:
 * **Darkvision.** You can see in dim light within 120 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.
-* **Blinding Lights.** When you are hit with a spell that deals fire or radiant damage, you must make a DC15 constitution saving throw. On a failed save, you are blinded and automatically fail every subsequent saving throw for this ability until the end of your turn. On a success, you are not blinded.
+* **Blinding Lights.** When you are hit with a spell that deals fire or radiant damage, you must make a DC15 constitution saving throw. On a failed save, you are blinded and automatically fail every subsequent saving throw for this ability until the end of your turn. On a success, you are not blinded and automatically succeed on ever subsequent saving throw for this ability until the end of your turn.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Sunlight Sensitivity.** You have disadvantage on attack rolls and Wisdom (Perception) checks that rely on sight when you, the target of the attack, or whatever you are trying to perceive is in direct sunlight.
 
