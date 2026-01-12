@@ -1,6 +1,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;Leipoterrans are a species of small, moth-like people, originating from floating villages within the Feywilds. Through accident, determination, or simply "flying too close to the sun", Leipoterrans left the Feywilds and entered the material plane, creating small, grounded villages in the densest of forests.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Nowadays, most Leipoterrans live on islands in the sky, in homage to their Feywild-dwelling ancestors, and some have even established trade routes with ground-dwelling societies. In cities, it's not uncommon to see a Leipoterran courier deliver letters directly to people's windows, or a Leipoterran lamplighter lighting up the streets when it gets dark. Some Leipoterrans have found success as mechanics, being able to squeeze into the tight spaces of broken machinery, and flying up to fix clockwork towers without the need of ladders.
+&nbsp;&nbsp;&nbsp;&nbsp;Nowadays, most Leipoterrans live on islands in the sky, in homage to their Feywild-dwelling ancestors, and some have even established trade routes with ground-dwelling societies. In cities, it's not uncommon to spot a Leipoterran courier deliver letters directly to people's windows, or a Leipoterran lamplighter lighting up the streets when it gets dark. Some Leipoterrans have found success as mechanics, being able to squeeze into the tight spaces of broken machinery, and flying up to fix clockwork towers without the need of ladders.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Ability Score Increase.** Your Dexterity score increases by 2.
 
@@ -8,7 +8,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Age.** Leipoterrans are considered mature when their exoskeleton fully hardens, which occurs in their early teens. Leipoterrans generally live less than half a century.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Alignment.** A Leipoterran's strong sense of community will cause them to tend towards being lawful. They tend towards good aswell.
+&nbsp;&nbsp;&nbsp;&nbsp;**Alignment.** A Leipoterran's strong sense of justice and community will cause them to tend towards being lawful, and their strive to aid others causes them to tend towards good as-well.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Size.** Leipoterrans are typically about a quarter of the height of humans. They stand between 1 and 2 feet tall, and are extremely lightweight, weighing between 30 to 50 pounds. Your size is Small.
 
