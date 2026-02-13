@@ -88,6 +88,7 @@ As always, check in with your DM first before using anything here.
 - [[Foxian|Race-‐-Foxian]]
 - [[Slime Folk|Race-‐-Slime-Folk]]
 - [[Leipoterran|Race-‐-Leipoterran]]
+- [[Menoterran|Race-‐-Menoterran]]
 ### Backgrounds
 - [[Thrall|Background-‐-Thrall]] (WIP)
 
