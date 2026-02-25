@@ -95,7 +95,7 @@ As always, check in with your DM first before using anything here.
 ___
 <details>
   <summary><i>Notes</i></summary>
-  <i>&nbsp;&nbsp;&nbsp;&nbsp;If anything is missing or links improperly, put in an issue. I unfortunately cant transclude pages (or don't know how to). There may be some inconsistencies, and I apologize for it.</i>
+  <i>&nbsp;&nbsp;&nbsp;&nbsp;If anything is missing or links improperly, put in an issue. I unfortunately cant transclude pages (or don't know how to), so I very easily WILL forget to add spells and stuff to the main page here</i>
 </details>
 
 
