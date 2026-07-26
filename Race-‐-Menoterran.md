@@ -14,7 +14,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Speed.** Your walking speed is 20 feet.
 
-&nbsp;&nbsp;&nbsp;&nbsp;**Flight.** Because of your aptitude in flight, your flying speed is 30 feet. You can't use this flying speed if you're wearing medium or heavy armor.
+&nbsp;&nbsp;&nbsp;&nbsp;**Flight.** Because of your aptitude in flight, your flying speed is 10 + your walking speed. You can't use this flying speed if you're wearing medium or heavy armor.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**Thin Wings.** Your wings are thinner and more delicate than most. You can't use your flying speed in extreme cold, in direct sunlight, or if you have been drenched in water within the last 5 minutes.
 
